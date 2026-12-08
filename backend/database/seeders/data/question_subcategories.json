@@ -1,0 +1,92 @@
+[
+  {
+    "id": "twk-pancasila-uud",
+    "category": "TWK",
+    "name": "Pancasila & UUD 1945"
+  },
+  {
+    "id": "twk-sejarah",
+    "category": "TWK",
+    "name": "Sejarah"
+  },
+  {
+    "id": "twk-wawasan-nusantara",
+    "category": "TWK",
+    "name": "Wawasan Nusantara"
+  },
+  {
+    "id": "twk-bela-negara",
+    "category": "TWK",
+    "name": "Bela Negara"
+  },
+  {
+    "id": "twk-nilai-asn",
+    "category": "TWK",
+    "name": "Nilai-nilai ASN"
+  },
+  {
+    "id": "tiu-deret-angka",
+    "category": "TIU",
+    "name": "Deret Angka"
+  },
+  {
+    "id": "tiu-aritmatika-sosial",
+    "category": "TIU",
+    "name": "Aritmatika Sosial"
+  },
+  {
+    "id": "tiu-soal-cerita",
+    "category": "TIU",
+    "name": "Soal Cerita"
+  },
+  {
+    "id": "tiu-peluang",
+    "category": "TIU",
+    "name": "Peluang"
+  },
+  {
+    "id": "tiu-statistik",
+    "category": "TIU",
+    "name": "Statistik"
+  },
+  {
+    "id": "tiu-verbal",
+    "category": "TIU",
+    "name": "Verbal"
+  },
+  {
+    "id": "tiu-logika",
+    "category": "TIU",
+    "name": "Logika"
+  },
+  {
+    "id": "tkp-pelayanan-publik",
+    "category": "TKP",
+    "name": "Pelayanan Publik"
+  },
+  {
+    "id": "tkp-budaya-organisasi",
+    "category": "TKP",
+    "name": "Budaya Organisasi"
+  },
+  {
+    "id": "tkp-berakhlak",
+    "category": "TKP",
+    "name": "berAKHLAK"
+  },
+  {
+    "id": "tkp-pengenalan-diri",
+    "category": "TKP",
+    "name": "Pengenalan Diri"
+  },
+  {
+    "id": "tkp-anti-radikalisme",
+    "category": "TKP",
+    "name": "Anti Radikalisme"
+  },
+  {
+    "id": "tkp-profesionalisme",
+    "category": "TKP",
+    "name": "Profesionalisme"
+  }
+]

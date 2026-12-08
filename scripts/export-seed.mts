@@ -1,0 +1,13 @@
+import { writeFileSync } from 'node:fs'
+const { SEED_QUESTIONS } = await import(new URL('../src/mocks/questions.ts', import.meta.url).href)
+const { SEED_MATERIALS } = await import(new URL('../src/mocks/materials.ts', import.meta.url).href)
+const { SEED_SUBCATEGORIES } = await import(new URL('../src/mocks/subcategories.ts', import.meta.url).href)
+const { SEED_FAQS, SEED_LEGAL, SEED_SUPPORT } = await import(new URL('../src/mocks/support.ts', import.meta.url).href)
+const { SEED_PLANS } = await import(new URL('../src/mocks/plans.ts', import.meta.url).href)
+const out = (file: string, data: unknown) => writeFileSync(new URL(`../backend/database/seeders/data/${file}`, import.meta.url), JSON.stringify(data, null, 2))
+out('questions.json', SEED_QUESTIONS)
+out('materials.json', SEED_MATERIALS)
+out('question_subcategories.json', SEED_SUBCATEGORIES)
+out('support.json', { settings: SEED_SUPPORT, faqs: SEED_FAQS, legal: SEED_LEGAL })
+out('plans.json', SEED_PLANS)
+console.log('questions', SEED_QUESTIONS.length, 'materials', SEED_MATERIALS.length, 'subcategories', SEED_SUBCATEGORIES.length)

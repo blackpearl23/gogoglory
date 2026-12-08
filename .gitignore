@@ -1,0 +1,8 @@
+node_modules
+dist
+docker/php/certs/*.crt
+tsconfig.tsbuildinfo
+.env.local
+.env.production
+.env.*.local
+**/.claude/settings.local.json

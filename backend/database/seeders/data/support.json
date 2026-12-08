@@ -1,0 +1,111 @@
+{
+  "settings": {
+    "whatsapp": "6281288312512",
+    "hours": "Setiap hari 08.00–21.00 WIB"
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "category": "Pembayaran",
+      "question": "Bagaimana cara bayar dengan QRIS?",
+      "answer": "Buka menu **Premium**, pilih paket (Kilat 1 Bulan, Fokus 3 Bulan, atau Juara 1 Tahun), tekan **Bayar dengan QRIS**, lalu pindai kode QRIS dengan aplikasi e-wallet atau mobile banking apa pun (GoPay, OVO, DANA, ShopeePay, BCA, BRI, dan lainnya). Kode berlaku 15 menit. Premium aktif otomatis begitu pembayaran berhasil.",
+      "sortOrder": 1,
+      "active": true
+    },
+    {
+      "id": "faq-2",
+      "category": "Pembayaran",
+      "question": "Sudah bayar tapi belum Premium?",
+      "answer": "Tunggu 1–2 menit lalu muat ulang halaman pembayaran. Jika status masih belum berubah, unggah bukti bayar di halaman pembayaran agar admin memverifikasi manual, atau tekan **Chat Admin via WhatsApp**. ID pembayaran otomatis ikut terkirim.",
+      "sortOrder": 2,
+      "active": true
+    },
+    {
+      "id": "faq-3",
+      "category": "Pembayaran",
+      "question": "Berapa lama masa aktif Premium?",
+      "answer": "Sesuai paket yang dibeli: **Kilat 30 hari**, **Fokus 90 hari**, atau **Juara 365 hari**, dihitung sejak pembayaran berhasil. Perpanjangan bisa dilakukan mulai 30 hari sebelum masa aktif habis, dan masa baru ditambahkan setelah tanggal berakhir.",
+      "sortOrder": 3,
+      "active": true
+    },
+    {
+      "id": "faq-4",
+      "category": "Akun",
+      "question": "Kenapa login ditolak karena batas 3 perangkat?",
+      "answer": "Satu akun hanya bisa aktif di **3 perangkat**. Buka **Akun → Perangkat saya** di salah satu perangkat yang masih masuk lalu tekan **Logout** pada perangkat yang tidak dipakai. Kalau tidak ada perangkat yang bisa dibuka, hubungi admin untuk reset perangkat.",
+      "sortOrder": 4,
+      "active": true
+    },
+    {
+      "id": "faq-5",
+      "category": "Akun",
+      "question": "Lupa password, bagaimana?",
+      "answer": "Tekan **Lupa password?** di halaman masuk, isi email akunmu, lalu buka tautan reset di email (berlaku 60 menit). Akun yang dibuat dengan Google tidak punya password; masuk saja dengan tombol Google.",
+      "sortOrder": 5,
+      "active": true
+    },
+    {
+      "id": "faq-6",
+      "category": "Latihan & Tryout",
+      "question": "Apa beda mode ujian dan mode belajar?",
+      "answer": "**Mode ujian** meniru CAT: pembahasan baru muncul setelah selesai. **Mode belajar** memungkinkan cek jawaban dan pembahasan per soal; jawaban yang sudah dicek terkunci dan timer tetap berjalan.",
+      "sortOrder": 6,
+      "active": true
+    },
+    {
+      "id": "faq-7",
+      "category": "Skor",
+      "question": "Bagaimana nilai TKP dihitung?",
+      "answer": "Setiap opsi TKP punya bobot **1 sampai 5**. Tidak ada jawaban bernilai 0; soal kosong bernilai 0. Nilai TKP adalah jumlah bobot opsi yang kamu pilih.",
+      "sortOrder": 7,
+      "active": true
+    },
+    {
+      "id": "faq-8",
+      "category": "Skor",
+      "question": "Apakah skor GoGoGlory sama dengan CAT BKN?",
+      "answer": "Penilaian mengikuti aturan resmi yang berlaku (komposisi soal, poin, dan ambang batas), tetapi soalnya berbeda. Skor dan persentil adalah **simulasi**, bukan jaminan kelulusan.",
+      "sortOrder": 8,
+      "active": true
+    },
+    {
+      "id": "faq-9",
+      "category": "Latihan & Tryout",
+      "question": "Kalau internet putus saat tryout?",
+      "answer": "Jawabanmu tetap tersimpan di perangkat dan dikirim otomatis saat koneksi kembali. Timer dihitung server, jadi tetap berjalan. Jangan hapus data browser selama tryout berlangsung.",
+      "sortOrder": 9,
+      "active": true
+    },
+    {
+      "id": "faq-10",
+      "category": "Latihan & Tryout",
+      "question": "Bagaimana cara melaporkan soal yang salah?",
+      "answer": "Di halaman **pembahasan** (atau setelah cek jawaban di mode belajar), tekan **Laporkan soal**, pilih jenis masalah, dan tulis keterangan singkat. Status laporan bisa dilihat di **Akun → Laporan saya**.",
+      "sortOrder": 10,
+      "active": true
+    }
+  ],
+  "legal": [
+    {
+      "type": "privacy",
+      "version": 1,
+      "effectiveAt": "2026-12-03T00:00:00.000Z",
+      "changeSummary": "Versi pertama Kebijakan Privasi GoGoGlory.",
+      "content": "## Kebijakan Privasi GoGoGlory\n\nKebijakan ini menjelaskan data pribadi apa yang kami kumpulkan, untuk apa, dan apa hakmu atas data tersebut, sesuai UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi.\n\n### Data yang kami kumpulkan\n\n- **Data akun**: nama akun, email, dan password dalam bentuk hash (kami tidak pernah menyimpan password aslimu).\n- **Login Google**: ID akun Google, nama, dan email bila kamu masuk dengan Google.\n- **Data perangkat**: nama perangkat, browser, dan waktu aktif terakhir (untuk batas 3 perangkat).\n- **Riwayat belajar**: jawaban, skor, waktu per soal, bookmark, dan laporan soal yang kamu kirim.\n- **Transaksi**: ID pembayaran, nominal, status, waktu, serta bukti bayar bila kamu mengunggahnya.\n- **Data penggunaan**: halaman yang dibuka dan performa aplikasi, tanpa nama atau email.\n\n### Untuk apa data dipakai\n\n- Menjalankan layanan: login, latihan, tryout, skor, dan rekomendasi belajar.\n- Memproses pembayaran dan mengaktifkan Premium.\n- Menjaga keamanan akun (batas perangkat, pencegahan penyalahgunaan).\n- Memperbaiki aplikasi (mencari error dan bagian yang lambat).\n\n### Pihak ketiga yang menerima data\n\n- **Payment gateway QRIS**: ID pembayaran dan nominal.\n- **Penyedia hosting & database**: menyimpan seluruh data di server.\n- **Google**: bila kamu memilih masuk dengan Google.\n- **Layanan pemantauan error**: hanya ID akun dan detail teknis error, tanpa email, nama, atau jawaban.\n\nKami tidak menjual data pribadimu.\n\n### Lama penyimpanan\n\n- Data akun disimpan selama akun aktif.\n- Setelah kamu menghapus akun, data pribadi dihapus dalam 7 hari. Riwayat jawaban disimpan dalam bentuk anonim untuk statistik soal.\n- Catatan transaksi disimpan untuk keperluan pembukuan, tanpa identitasmu.\n- Data penggunaan dihapus otomatis setelah 13 bulan.\n\n### Hak kamu\n\n- **Akses & koreksi**: lihat dan ubah nama akun di menu Akun.\n- **Hapus**: hapus akun sendiri di **Akun → Hapus akun**.\n- **Tanya**: hubungi kami lewat WhatsApp di halaman Bantuan.\n\n### Kontak\n\nWhatsApp: 0812-8831-2512 · Halaman Bantuan di aplikasi.\n\nBerlaku sejak 3 Desember 2026."
+    },
+    {
+      "type": "terms",
+      "version": 1,
+      "effectiveAt": "2026-12-03T00:00:00.000Z",
+      "changeSummary": "Versi pertama Syarat & Ketentuan GoGoGlory.",
+      "content": "## Syarat & Ketentuan GoGoGlory\n\nDengan membuat akun, kamu menyetujui ketentuan berikut.\n\n### Layanan & harga\n\n- Akun free bisa dipakai tanpa biaya dengan akses terbatas.\n- Premium seharga **Rp10.000 untuk 365 hari** sejak pembayaran berhasil.\n- Masa aktif Premium melekat pada akunmu dan **tidak dapat dipindahtangankan**.\n\n### Pengembalian dana\n\n- Pembayaran yang sudah berhasil tidak dapat dikembalikan, kecuali terjadi pembayaran ganda atau Premium tidak aktif karena kesalahan sistem kami.\n- Ajukan lewat WhatsApp admin paling lambat 7 hari setelah pembayaran, sertakan ID pembayaran.\n\n### Akun & perangkat\n\n- Satu akun aktif di **maksimal 3 perangkat**.\n- Akun untuk pemakaian pribadi. **Dilarang berbagi akun** dengan orang lain.\n\n### Konten\n\n- Seluruh soal, pembahasan, dan materi adalah hak cipta GoGoGlory.\n- **Dilarang menyalin, menjual, atau menyebarkan** soal dan pembahasan tanpa izin tertulis.\n\n### Batasan\n\n- GoGoGlory **tidak berafiliasi** dengan BKN maupun KemenPANRB.\n- Skor, persentil, dan ranking adalah **simulasi**, bukan jaminan kelulusan seleksi.\n\n### Penonaktifan akun\n\nKami berhak menonaktifkan akun yang melanggar ketentuan ini, misalnya berbagi akun atau menyebarkan soal.\n\nBerlaku sejak 3 Desember 2026."
+    },
+    {
+      "type": "terms",
+      "version": 2,
+      "effectiveAt": "2026-12-08T00:00:00.000Z",
+      "changeSummary": "Harga Premium kini berupa paket: **Kilat 1 Bulan Rp9.900**, **Fokus 3 Bulan Rp19.900**, dan **Juara 1 Tahun Rp49.900**. Pembelian sebelumnya tetap berlaku sampai masa aktifnya habis.",
+      "content": "## Syarat & Ketentuan GoGoGlory\n\nDengan membuat akun, kamu menyetujui ketentuan berikut.\n\n### Layanan & harga\n\n- Akun free bisa dipakai tanpa biaya dengan akses terbatas.\n- Premium tersedia dalam paket berjangka, mis. **Kilat 1 Bulan**, **Fokus 3 Bulan**, dan **Juara 1 Tahun**. Harga dan masa aktif tiap paket tercantum di halaman Harga dan halaman Premium saat pembelian.\n- Masa aktif dihitung sejak pembayaran berhasil. Perpanjangan menambahkan masa aktif setelah tanggal berakhir.\n- Pembelian sebelum perubahan harga tetap berlaku sampai masa aktifnya habis.\n- Masa aktif Premium melekat pada akunmu dan **tidak dapat dipindahtangankan**.\n\n### Pengembalian dana\n\n- Pembayaran yang sudah berhasil tidak dapat dikembalikan, kecuali terjadi pembayaran ganda atau Premium tidak aktif karena kesalahan sistem kami.\n- Ajukan lewat WhatsApp admin paling lambat 7 hari setelah pembayaran, sertakan ID pembayaran.\n\n### Akun & perangkat\n\n- Satu akun aktif di **maksimal 3 perangkat**.\n- Akun untuk pemakaian pribadi. **Dilarang berbagi akun** dengan orang lain.\n\n### Konten\n\n- Seluruh soal, pembahasan, dan materi adalah hak cipta GoGoGlory.\n- **Dilarang menyalin, menjual, atau menyebarkan** soal dan pembahasan tanpa izin tertulis.\n\n### Batasan\n\n- GoGoGlory **tidak berafiliasi** dengan BKN maupun KemenPANRB.\n- Skor, persentil, dan ranking adalah **simulasi**, bukan jaminan kelulusan seleksi.\n\n### Penonaktifan akun\n\nKami berhak menonaktifkan akun yang melanggar ketentuan ini, misalnya berbagi akun atau menyebarkan soal.\n\nBerlaku sejak 8 Desember 2026."
+    }
+  ]
+}

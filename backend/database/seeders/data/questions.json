@@ -1,0 +1,1805 @@
+[
+  {
+    "id": "twk-01",
+    "category": "TWK",
+    "subcategory": "Pancasila & UUD 1945",
+    "level": "Mudah",
+    "text": "Pancasila sebagai dasar negara disahkan secara resmi oleh PPKI bersamaan dengan pengesahan UUD 1945 pada tanggal …",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Juni 1945"
+      },
+      {
+        "key": "B",
+        "text": "22 Juni 1945"
+      },
+      {
+        "key": "C",
+        "text": "17 Agustus 1945"
+      },
+      {
+        "key": "D",
+        "text": "18 Agustus 1945"
+      },
+      {
+        "key": "E",
+        "text": "29 Mei 1945"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1 Juni 1945 adalah pidato Soekarno yang diperingati sebagai Hari Lahir Pancasila, 22 Juni 1945 adalah lahirnya Piagam Jakarta, dan 29 Mei 1945 adalah awal sidang BPUPKI. Pengesahan resmi dilakukan PPKI pada 18 Agustus 1945, sehari setelah proklamasi, karena rumusan Pancasila tercantum dalam Pembukaan UUD 1945 yang disahkan hari itu.",
+    "reference": "Risalah Sidang PPKI, 18 Agustus 1945",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-pancasila-uud",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-02",
+    "category": "TWK",
+    "subcategory": "Pancasila & UUD 1945",
+    "level": "Sedang",
+    "text": "Perubahan sila pertama dalam Piagam Jakarta menjadi \"Ketuhanan Yang Maha Esa\" dilakukan untuk menjaga persatuan. Tokoh yang menerima aspirasi dari wakil Indonesia bagian timur lalu mengusulkan perubahan tersebut adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ir. Soekarno"
+      },
+      {
+        "key": "B",
+        "text": "Drs. Mohammad Hatta"
+      },
+      {
+        "key": "C",
+        "text": "Prof. Soepomo"
+      },
+      {
+        "key": "D",
+        "text": "Mr. Mohammad Yamin"
+      },
+      {
+        "key": "E",
+        "text": "Ki Bagus Hadikusumo"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pada sore hari 17 Agustus 1945, Mohammad Hatta menerima keberatan dari perwakilan Indonesia bagian timur terkait tujuh kata dalam sila pertama. Hatta kemudian membicarakannya dengan tokoh-tokoh Islam, termasuk Ki Bagus Hadikusumo, sebelum sidang PPKI 18 Agustus 1945. Inti nilai yang diuji: mengutamakan persatuan di atas kepentingan golongan.",
+    "reference": "Mohammad Hatta, \"Sekitar Proklamasi 17 Agustus 1945\"",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-pancasila-uud",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-03",
+    "category": "TWK",
+    "subcategory": "Pancasila & UUD 1945",
+    "level": "Mudah",
+    "text": "Ketentuan \"Negara Indonesia adalah negara hukum\" tercantum dalam UUD NRI Tahun 1945 …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 1 ayat (1)"
+      },
+      {
+        "key": "B",
+        "text": "Pasal 1 ayat (2)"
+      },
+      {
+        "key": "C",
+        "text": "Pasal 1 ayat (3)"
+      },
+      {
+        "key": "D",
+        "text": "Pasal 27 ayat (1)"
+      },
+      {
+        "key": "E",
+        "text": "Pasal 28D ayat (1)"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pasal 1 ayat (1) mengatur bentuk negara kesatuan berbentuk republik, ayat (2) mengatur kedaulatan di tangan rakyat, dan ayat (3) menegaskan Indonesia sebagai negara hukum. Pasal 27 ayat (1) dan 28D ayat (1) mengatur kesamaan kedudukan dan kepastian hukum warga negara.",
+    "reference": "UUD NRI Tahun 1945, Pasal 1",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-pancasila-uud",
+    "type": "tryout"
+  },
+  {
+    "id": "twk-04",
+    "category": "TWK",
+    "subcategory": "Pancasila & UUD 1945",
+    "level": "Mudah",
+    "text": "Semboyan \"Bhinneka Tunggal Ika\" dikutip dari kitab …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Negarakertagama karya Mpu Prapanca"
+      },
+      {
+        "key": "B",
+        "text": "Sutasoma karya Mpu Tantular"
+      },
+      {
+        "key": "C",
+        "text": "Arjunawiwaha karya Mpu Kanwa"
+      },
+      {
+        "key": "D",
+        "text": "Pararaton"
+      },
+      {
+        "key": "E",
+        "text": "Bharatayuddha karya Mpu Sedah dan Mpu Panuluh"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Frasa \"Bhinneka tunggal ika tan hana dharma mangrwa\" berasal dari Kakawin Sutasoma karya Mpu Tantular pada masa Majapahit. Maknanya: berbeda-beda tetapi tetap satu, tidak ada kebenaran yang mendua.",
+    "reference": "PP No. 66 Tahun 1951 tentang Lambang Negara",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-pancasila-uud",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-05",
+    "category": "TWK",
+    "subcategory": "Pancasila & UUD 1945",
+    "level": "Sedang",
+    "text": "Lembaga negara yang berwenang mengadili pada tingkat pertama dan terakhir untuk menguji undang-undang terhadap UUD adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mahkamah Agung"
+      },
+      {
+        "key": "B",
+        "text": "Mahkamah Konstitusi"
+      },
+      {
+        "key": "C",
+        "text": "Komisi Yudisial"
+      },
+      {
+        "key": "D",
+        "text": "Dewan Perwakilan Rakyat"
+      },
+      {
+        "key": "E",
+        "text": "Majelis Permusyawaratan Rakyat"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Menurut Pasal 24C ayat (1), Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD. Mahkamah Agung menguji peraturan di bawah undang-undang terhadap undang-undang (Pasal 24A ayat (1)).",
+    "reference": "UUD NRI Tahun 1945, Pasal 24C ayat (1)",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-pancasila-uud",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-06",
+    "category": "TWK",
+    "subcategory": "Sejarah",
+    "level": "Mudah",
+    "text": "Ikrar Sumpah Pemuda yang menegaskan satu tanah air, satu bangsa, dan menjunjung bahasa persatuan dihasilkan dalam …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kongres Pemuda I tahun 1926"
+      },
+      {
+        "key": "B",
+        "text": "Kongres Pemuda II tahun 1928"
+      },
+      {
+        "key": "C",
+        "text": "Sidang BPUPKI tahun 1945"
+      },
+      {
+        "key": "D",
+        "text": "Kongres Bahasa Indonesia I tahun 1938"
+      },
+      {
+        "key": "E",
+        "text": "Konferensi Meja Bundar tahun 1949"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sumpah Pemuda diikrarkan pada 28 Oktober 1928 dalam Kongres Pemuda II di Batavia. Kongres Pemuda I (1926) belum menghasilkan rumusan ikrar bersama.",
+    "reference": "Arsip Museum Sumpah Pemuda",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-sejarah",
+    "type": "tryout"
+  },
+  {
+    "id": "twk-07",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "level": "Sedang",
+    "text": "Perilaku yang paling mencerminkan pengamalan sila ketiga Pancasila dalam lingkungan kerja instansi pemerintah adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membentuk kelompok kerja berdasarkan kesamaan daerah asal"
+      },
+      {
+        "key": "B",
+        "text": "Mendahulukan kepentingan bangsa dan instansi di atas kepentingan pribadi atau golongan"
+      },
+      {
+        "key": "C",
+        "text": "Menolak pendapat rekan yang berbeda latar belakang"
+      },
+      {
+        "key": "D",
+        "text": "Bekerja sendiri agar hasil lebih cepat"
+      },
+      {
+        "key": "E",
+        "text": "Mengutamakan rekan satu angkatan dalam pembagian tugas"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sila ketiga \"Persatuan Indonesia\" menekankan cinta tanah air, rela berkorban, dan menempatkan persatuan serta kepentingan bangsa di atas kepentingan pribadi atau golongan. Opsi lain justru menguatkan sekat golongan.",
+    "reference": "Tap MPR No. I/MPR/2003 (butir pengamalan Pancasila)",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-bela-negara",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-08",
+    "category": "TWK",
+    "subcategory": "Wawasan Nusantara",
+    "level": "Sedang",
+    "text": "Deklarasi Djuanda 13 Desember 1957 memiliki arti penting bagi Indonesia karena …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menetapkan batas wilayah udara Indonesia"
+      },
+      {
+        "key": "B",
+        "text": "Menegaskan laut di antara pulau-pulau sebagai bagian tak terpisahkan dari wilayah Indonesia"
+      },
+      {
+        "key": "C",
+        "text": "Menyatakan Indonesia sebagai negara serikat"
+      },
+      {
+        "key": "D",
+        "text": "Mengakhiri konfrontasi dengan Malaysia"
+      },
+      {
+        "key": "E",
+        "text": "Menetapkan Irian Barat sebagai provinsi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Deklarasi Djuanda mengubah konsep laut teritorial warisan kolonial (3 mil dari garis pantai) menjadi prinsip negara kepulauan. Perairan di antara pulau menjadi satu kesatuan wilayah, dan konsep ini kemudian diakui dalam UNCLOS 1982.",
+    "reference": "UNCLOS 1982; UU No. 17 Tahun 1985",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-wawasan-nusantara",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-09",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "level": "Sedang",
+    "text": "Rumusan \"Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara\" terdapat dalam …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 27 ayat (3) UUD 1945"
+      },
+      {
+        "key": "B",
+        "text": "Pasal 30 ayat (2) UUD 1945"
+      },
+      {
+        "key": "C",
+        "text": "Pasal 28 UUD 1945"
+      },
+      {
+        "key": "D",
+        "text": "Pasal 31 ayat (1) UUD 1945"
+      },
+      {
+        "key": "E",
+        "text": "Pasal 33 ayat (3) UUD 1945"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pasal 27 ayat (3) memuat hak dan kewajiban upaya pembelaan negara. Pasal 30 ayat (2) mengatur sistem pertahanan dan keamanan rakyat semesta (Sishankamrata), sedangkan Pasal 31 ayat (1) tentang pendidikan dan Pasal 33 ayat (3) tentang sumber daya alam.",
+    "reference": "UUD NRI Tahun 1945, Pasal 27 ayat (3)",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-bela-negara",
+    "type": "tryout"
+  },
+  {
+    "id": "twk-10",
+    "category": "TWK",
+    "subcategory": "Nilai-nilai ASN",
+    "level": "Mudah",
+    "text": "Nilai dasar ASN \"BerAKHLAK\" terdiri atas nilai-nilai berikut, KECUALI …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Akuntabel"
+      },
+      {
+        "key": "B",
+        "text": "Harmonis"
+      },
+      {
+        "key": "C",
+        "text": "Loyal"
+      },
+      {
+        "key": "D",
+        "text": "Adaptif"
+      },
+      {
+        "key": "E",
+        "text": "Kreatif"
+      }
+    ],
+    "answer": "E",
+    "explanation": "BerAKHLAK adalah singkatan dari Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, dan Kolaboratif. Huruf \"K\" mewakili Kompeten dan Kolaboratif, bukan Kreatif.",
+    "reference": "SE MenPANRB No. 20 Tahun 2021",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-nilai-asn",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-11",
+    "category": "TWK",
+    "subcategory": "Pancasila & UUD 1945",
+    "level": "Mudah",
+    "text": "Sejak era reformasi, UUD 1945 telah mengalami perubahan (amandemen) sebanyak …",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 kali"
+      },
+      {
+        "key": "B",
+        "text": "3 kali"
+      },
+      {
+        "key": "C",
+        "text": "4 kali"
+      },
+      {
+        "key": "D",
+        "text": "5 kali"
+      },
+      {
+        "key": "E",
+        "text": "6 kali"
+      }
+    ],
+    "answer": "C",
+    "explanation": "UUD 1945 diamandemen empat kali oleh MPR dalam Sidang Umum/Tahunan 1999, 2000, 2001, dan 2002.",
+    "reference": "UUD NRI Tahun 1945 (Perubahan I–IV)",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-pancasila-uud",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-12",
+    "category": "TWK",
+    "subcategory": "Pancasila & UUD 1945",
+    "level": "Mudah",
+    "text": "Ketentuan \"Bahasa Negara ialah Bahasa Indonesia\" diatur dalam UUD 1945 …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 35"
+      },
+      {
+        "key": "B",
+        "text": "Pasal 36"
+      },
+      {
+        "key": "C",
+        "text": "Pasal 36A"
+      },
+      {
+        "key": "D",
+        "text": "Pasal 36B"
+      },
+      {
+        "key": "E",
+        "text": "Pasal 36C"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pasal 35 mengatur Bendera Negara, Pasal 36 mengatur Bahasa Negara, Pasal 36A mengatur Lambang Negara, Pasal 36B mengatur Lagu Kebangsaan, dan Pasal 36C mengamanatkan pengaturan lebih lanjut dengan undang-undang.",
+    "reference": "UUD NRI Tahun 1945, Pasal 36",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-pancasila-uud",
+    "type": "tryout"
+  },
+  {
+    "id": "twk-13",
+    "category": "TWK",
+    "subcategory": "Nilai-nilai ASN",
+    "level": "Sulit",
+    "text": "Seorang pegawai negeri menerima gratifikasi yang berhubungan dengan jabatannya. Agar tidak dianggap suap, gratifikasi tersebut wajib dilaporkan kepada KPK paling lambat …",
+    "options": [
+      {
+        "key": "A",
+        "text": "7 hari kerja sejak diterima"
+      },
+      {
+        "key": "B",
+        "text": "14 hari kerja sejak diterima"
+      },
+      {
+        "key": "C",
+        "text": "30 hari kerja sejak diterima"
+      },
+      {
+        "key": "D",
+        "text": "60 hari kalender sejak diterima"
+      },
+      {
+        "key": "E",
+        "text": "90 hari kalender sejak diterima"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pasal 12C UU No. 20 Tahun 2001 menyatakan gratifikasi tidak dianggap suap apabila dilaporkan kepada KPK paling lambat 30 hari kerja sejak tanggal diterima.",
+    "reference": "UU No. 20 Tahun 2001, Pasal 12B–12C",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-nilai-asn",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-14",
+    "category": "TWK",
+    "subcategory": "Wawasan Nusantara",
+    "level": "Sedang",
+    "text": "Dalam konsep Asta Gatra, aspek berikut yang termasuk Tri Gatra (aspek alamiah) adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ideologi"
+      },
+      {
+        "key": "B",
+        "text": "Politik"
+      },
+      {
+        "key": "C",
+        "text": "Demografi"
+      },
+      {
+        "key": "D",
+        "text": "Ekonomi"
+      },
+      {
+        "key": "E",
+        "text": "Sosial budaya"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Tri Gatra (aspek alamiah) meliputi geografi, demografi (kependudukan), dan sumber kekayaan alam. Ideologi, politik, ekonomi, sosial budaya, dan pertahanan keamanan termasuk Panca Gatra (aspek sosial).",
+    "reference": "Lemhannas RI, Konsepsi Ketahanan Nasional",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-wawasan-nusantara",
+    "type": "latihan"
+  },
+  {
+    "id": "twk-15",
+    "category": "TWK",
+    "subcategory": "Pancasila & UUD 1945",
+    "level": "Mudah",
+    "text": "Dalam rapat warga terjadi perbedaan pendapat tentang penggunaan dana kas. Sikap yang paling sesuai dengan sila keempat Pancasila adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti pendapat warga yang paling berpengaruh"
+      },
+      {
+        "key": "B",
+        "text": "Melakukan musyawarah untuk mencapai mufakat dan menerima hasilnya dengan tanggung jawab"
+      },
+      {
+        "key": "C",
+        "text": "Menunda keputusan tanpa batas waktu"
+      },
+      {
+        "key": "D",
+        "text": "Menyerahkan keputusan sepenuhnya kepada bendahara"
+      },
+      {
+        "key": "E",
+        "text": "Melakukan pemungutan suara tanpa diskusi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sila keempat menekankan pengambilan keputusan melalui musyawarah untuk mufakat dengan semangat kekeluargaan, serta menerima dan melaksanakan hasilnya dengan iktikad baik. Voting dapat ditempuh jika mufakat tidak tercapai, tetapi bukan tanpa diskusi.",
+    "reference": "Tap MPR No. I/MPR/2003",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "twk-pancasila-uud",
+    "type": "tryout"
+  },
+  {
+    "id": "tiu-01",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "level": "Mudah",
+    "text": "Tentukan bilangan berikutnya: 2, 5, 11, 23, 47, …",
+    "options": [
+      {
+        "key": "A",
+        "text": "93"
+      },
+      {
+        "key": "B",
+        "text": "94"
+      },
+      {
+        "key": "C",
+        "text": "95"
+      },
+      {
+        "key": "D",
+        "text": "96"
+      },
+      {
+        "key": "E",
+        "text": "97"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Polanya ×2 + 1: 2→5→11→23→47→(47×2)+1 = 95.",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (deret)",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-deret-angka",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-02",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "level": "Sedang",
+    "text": "Tentukan bilangan berikutnya: 3, 4, 7, 11, 18, 29, …",
+    "options": [
+      {
+        "key": "A",
+        "text": "40"
+      },
+      {
+        "key": "B",
+        "text": "43"
+      },
+      {
+        "key": "C",
+        "text": "45"
+      },
+      {
+        "key": "D",
+        "text": "47"
+      },
+      {
+        "key": "E",
+        "text": "49"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Setiap suku adalah jumlah dua suku sebelumnya: 3+4=7, 4+7=11, 7+11=18, 11+18=29, 18+29=47.",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (deret)",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-deret-angka",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-03",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "level": "Mudah",
+    "text": "DOKTER : STETOSKOP = … : …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Petani : Sawah"
+      },
+      {
+        "key": "B",
+        "text": "Petani : Cangkul"
+      },
+      {
+        "key": "C",
+        "text": "Guru : Sekolah"
+      },
+      {
+        "key": "D",
+        "text": "Nelayan : Laut"
+      },
+      {
+        "key": "E",
+        "text": "Hakim : Terdakwa"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Hubungannya adalah profesi dan alat kerjanya. Stetoskop adalah alat dokter, cangkul adalah alat petani. Sawah, sekolah, dan laut adalah tempat kerja, sedangkan terdakwa adalah pihak yang ditangani hakim.",
+    "reference": "Kisi-kisi TIU: kemampuan verbal (analogi)",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-verbal",
+    "type": "tryout"
+  },
+  {
+    "id": "tiu-04",
+    "category": "TIU",
+    "subcategory": "Logika",
+    "level": "Sedang",
+    "text": "Semua ASN wajib menjaga integritas. Sebagian pegawai kantor X adalah ASN. Kesimpulan yang tepat adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua pegawai kantor X wajib menjaga integritas"
+      },
+      {
+        "key": "B",
+        "text": "Sebagian pegawai kantor X wajib menjaga integritas"
+      },
+      {
+        "key": "C",
+        "text": "Semua yang menjaga integritas adalah ASN"
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada pegawai kantor X yang menjaga integritas"
+      },
+      {
+        "key": "E",
+        "text": "Sebagian ASN bukan pegawai kantor X"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Premis 1 (semua A adalah B) dan premis 2 (sebagian C adalah A) menghasilkan kesimpulan sebagian C adalah B. Jadi sebagian pegawai kantor X wajib menjaga integritas.",
+    "reference": "Kisi-kisi TIU: kemampuan figural & logika (silogisme)",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-logika",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-05",
+    "category": "TIU",
+    "subcategory": "Aritmatika Sosial",
+    "level": "Mudah",
+    "text": "Hasil dari 25% × 480 + ⅓ × 270 adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "180"
+      },
+      {
+        "key": "B",
+        "text": "195"
+      },
+      {
+        "key": "C",
+        "text": "200"
+      },
+      {
+        "key": "D",
+        "text": "210"
+      },
+      {
+        "key": "E",
+        "text": "225"
+      }
+    ],
+    "answer": "D",
+    "explanation": "25% × 480 = 120, ⅓ × 270 = 90, sehingga 120 + 90 = 210.",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (berhitung)",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-aritmatika-sosial",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-06",
+    "category": "TIU",
+    "subcategory": "Aritmatika Sosial",
+    "level": "Sedang",
+    "text": "Suatu pekerjaan dapat diselesaikan 12 orang dalam 15 hari. Jika dikerjakan 18 orang dengan kemampuan yang sama, pekerjaan selesai dalam …",
+    "options": [
+      {
+        "key": "A",
+        "text": "8 hari"
+      },
+      {
+        "key": "B",
+        "text": "9 hari"
+      },
+      {
+        "key": "C",
+        "text": "10 hari"
+      },
+      {
+        "key": "D",
+        "text": "12 hari"
+      },
+      {
+        "key": "E",
+        "text": "22,5 hari"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Ini perbandingan berbalik nilai: 12 × 15 = 18 × x, sehingga x = 180 / 18 = 10 hari.",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (perbandingan)",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-aritmatika-sosial",
+    "type": "tryout"
+  },
+  {
+    "id": "tiu-07",
+    "category": "TIU",
+    "subcategory": "Aritmatika Sosial",
+    "level": "Sedang",
+    "text": "Harga sebuah barang Rp250.000 dinaikkan 20%, lalu diberi diskon 20% dari harga baru. Harga akhirnya adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp240.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp250.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp245.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp260.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp230.000"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Setelah naik 20%: 250.000 × 1,2 = 300.000. Setelah diskon 20%: 300.000 × 0,8 = 240.000. Naik lalu turun dengan persentase yang sama selalu menghasilkan harga lebih rendah (turun 4%).",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (soal cerita)",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-aritmatika-sosial",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-08",
+    "category": "TIU",
+    "subcategory": "Soal Cerita",
+    "level": "Mudah",
+    "text": "Jarak 180 km ditempuh dalam waktu 2 jam 30 menit. Kecepatan rata-ratanya adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "60 km/jam"
+      },
+      {
+        "key": "B",
+        "text": "65 km/jam"
+      },
+      {
+        "key": "C",
+        "text": "70 km/jam"
+      },
+      {
+        "key": "D",
+        "text": "72 km/jam"
+      },
+      {
+        "key": "E",
+        "text": "75 km/jam"
+      }
+    ],
+    "answer": "D",
+    "explanation": "2 jam 30 menit = 2,5 jam. Kecepatan = 180 / 2,5 = 72 km/jam.",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (soal cerita)",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-soal-cerita",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-09",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "level": "Mudah",
+    "text": "Lawan kata EKSPLISIT adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tegas"
+      },
+      {
+        "key": "B",
+        "text": "Implisit"
+      },
+      {
+        "key": "C",
+        "text": "Jelas"
+      },
+      {
+        "key": "D",
+        "text": "Terbuka"
+      },
+      {
+        "key": "E",
+        "text": "Lugas"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Eksplisit berarti gamblang atau tersurat. Lawannya adalah implisit (tersirat). Tegas, jelas, terbuka, dan lugas justru bermakna dekat dengan eksplisit.",
+    "reference": "KBBI Daring",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-verbal",
+    "type": "tryout"
+  },
+  {
+    "id": "tiu-10",
+    "category": "TIU",
+    "subcategory": "Verbal",
+    "level": "Mudah",
+    "text": "Padanan kata KONKLUSI adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pendahuluan"
+      },
+      {
+        "key": "B",
+        "text": "Kesimpulan"
+      },
+      {
+        "key": "C",
+        "text": "Gagasan"
+      },
+      {
+        "key": "D",
+        "text": "Persoalan"
+      },
+      {
+        "key": "E",
+        "text": "Pertimbangan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Konklusi berarti kesimpulan atau simpulan dari suatu uraian.",
+    "reference": "KBBI Daring",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-verbal",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-11",
+    "category": "TIU",
+    "subcategory": "Logika",
+    "level": "Sedang",
+    "text": "A lebih tinggi daripada B. C lebih pendek daripada B. D lebih tinggi daripada A. Siapakah yang paling pendek?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A"
+      },
+      {
+        "key": "B",
+        "text": "B"
+      },
+      {
+        "key": "C",
+        "text": "C"
+      },
+      {
+        "key": "D",
+        "text": "D"
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditentukan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Urutannya dari tertinggi: D > A > B > C. Jadi C yang paling pendek.",
+    "reference": "Kisi-kisi TIU: penalaran analitis",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-logika",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-12",
+    "category": "TIU",
+    "subcategory": "Aritmatika Sosial",
+    "level": "Mudah",
+    "text": "Hasil dari 0,125 × 64 adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "6"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "16"
+      },
+      {
+        "key": "E",
+        "text": "18"
+      }
+    ],
+    "answer": "B",
+    "explanation": "0,125 = ⅛, sehingga ⅛ × 64 = 8.",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (berhitung)",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-aritmatika-sosial",
+    "type": "tryout"
+  },
+  {
+    "id": "tiu-13",
+    "category": "TIU",
+    "subcategory": "Logika",
+    "level": "Sulit",
+    "text": "Tentukan huruf berikutnya: A, C, F, J, O, …",
+    "options": [
+      {
+        "key": "A",
+        "text": "S"
+      },
+      {
+        "key": "B",
+        "text": "T"
+      },
+      {
+        "key": "C",
+        "text": "U"
+      },
+      {
+        "key": "D",
+        "text": "V"
+      },
+      {
+        "key": "E",
+        "text": "W"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Ubah huruf menjadi urutan angka: A=1, C=3, F=6, J=10, O=15. Selisihnya +2, +3, +4, +5, lalu +6, sehingga 15 + 6 = 21 = U.",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (deret)",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-logika",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-14",
+    "category": "TIU",
+    "subcategory": "Soal Cerita",
+    "level": "Sulit",
+    "text": "Umur ayah sekarang tiga kali umur anaknya. Sepuluh tahun lagi, umur ayah dua kali umur anaknya. Umur anak sekarang adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "8 tahun"
+      },
+      {
+        "key": "B",
+        "text": "10 tahun"
+      },
+      {
+        "key": "C",
+        "text": "12 tahun"
+      },
+      {
+        "key": "D",
+        "text": "15 tahun"
+      },
+      {
+        "key": "E",
+        "text": "20 tahun"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Misalkan umur anak x, maka umur ayah 3x. Sepuluh tahun lagi berlaku 3x + 10 = 2(x + 10), sehingga 3x + 10 = 2x + 20 dan x = 10.",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (soal cerita)",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-soal-cerita",
+    "type": "latihan"
+  },
+  {
+    "id": "tiu-15",
+    "category": "TIU",
+    "subcategory": "Statistik",
+    "level": "Sedang",
+    "text": "Rata-rata lima bilangan adalah 12. Jika satu bilangan dikeluarkan, rata-rata empat bilangan sisanya menjadi 11. Bilangan yang dikeluarkan adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "11"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "14"
+      },
+      {
+        "key": "D",
+        "text": "16"
+      },
+      {
+        "key": "E",
+        "text": "18"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Jumlah lima bilangan = 5 × 12 = 60 dan jumlah empat bilangan = 4 × 11 = 44. Bilangan yang dikeluarkan = 60 − 44 = 16.",
+    "reference": "Kisi-kisi TIU: kemampuan numerik (statistika)",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tiu-statistik",
+    "type": "tryout"
+  },
+  {
+    "id": "tkp-01",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "level": "Mudah",
+    "text": "Seorang warga marah di loket karena antrean berjalan lambat. Sikap Anda sebagai petugas layanan adalah …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta satpam mengeluarkan warga tersebut",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menenangkan warga dengan sopan, menjelaskan penyebab keterlambatan, dan membantu sesuai prosedur",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Mendahulukan layanan warga tersebut agar tidak membuat keributan",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya karena semua warga juga menunggu",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Meminta maaf dan menyampaikan bahwa antrean akan segera diproses",
+        "score": 4
+      }
+    ],
+    "explanation": "Respons terbaik (5) adalah menenangkan, menjelaskan, dan tetap melayani sesuai prosedur tanpa melanggar urutan. Mendahulukan warga yang marah (2) tidak adil bagi warga lain, sedangkan mengusir (1) bertentangan dengan orientasi pelayanan.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-pelayanan-publik",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-02",
+    "category": "TKP",
+    "subcategory": "Budaya Organisasi",
+    "level": "Sedang",
+    "text": "Anda membutuhkan data dari unit lain untuk menyelesaikan laporan, tetapi belum mengenal pegawai di unit tersebut. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunggu atasan memintakan data tersebut",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Mendatangi unit tersebut, memperkenalkan diri, dan menjelaskan kebutuhan data sesuai prosedur",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menggunakan data lama yang tersedia",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Mengirim surat resmi lalu menunggu balasan",
+        "score": 4
+      },
+      {
+        "key": "E",
+        "text": "Meminta tolong rekan yang mengenal pegawai di unit itu",
+        "score": 3
+      }
+    ],
+    "explanation": "Jejaring kerja menekankan inisiatif membangun hubungan kerja yang produktif. Datang langsung, memperkenalkan diri, dan mengikuti prosedur (5) paling efektif. Memakai data lama (1) berisiko menghasilkan laporan yang tidak akurat.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-budaya-organisasi",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-03",
+    "category": "TKP",
+    "subcategory": "Budaya Organisasi",
+    "level": "Mudah",
+    "text": "Anda ditempatkan di daerah dengan bahasa dan adat yang sangat berbeda dari daerah asal Anda. Sikap Anda …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mempelajari bahasa dan adat setempat serta aktif berinteraksi dengan warga",
+        "score": 5
+      },
+      {
+        "key": "B",
+        "text": "Bergaul hanya dengan sesama pendatang",
+        "score": 2
+      },
+      {
+        "key": "C",
+        "text": "Mengajukan pindah tugas secepatnya",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Menyesuaikan diri seperlunya untuk keperluan pekerjaan",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Meminta rekan setempat menjadi penerjemah saat diperlukan",
+        "score": 4
+      }
+    ],
+    "explanation": "Aspek sosial budaya menilai kemampuan beradaptasi dan menghargai keberagaman. Proaktif mempelajari budaya setempat (5) adalah pilihan terbaik, sedangkan meminta pindah (1) menunjukkan ketidakmampuan beradaptasi.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-budaya-organisasi",
+    "type": "tryout"
+  },
+  {
+    "id": "tkp-04",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "level": "Mudah",
+    "text": "Kantor Anda mulai menerapkan aplikasi persuratan elektronik yang belum Anda kuasai. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap memakai cara manual karena lebih terbiasa",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Meminta rekan mengerjakan bagian yang memakai aplikasi",
+        "score": 2
+      },
+      {
+        "key": "C",
+        "text": "Mempelajari panduan, mengikuti pelatihan, dan langsung mempraktikkannya",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Menunggu sampai semua rekan mahir agar bisa bertanya",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Bertanya kepada admin aplikasi setiap kali menemui kendala",
+        "score": 4
+      }
+    ],
+    "explanation": "Aspek TIK menilai kemauan memanfaatkan teknologi untuk meningkatkan kinerja. Belajar mandiri dan mempraktikkan langsung (5) adalah pilihan terbaik.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-profesionalisme",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-05",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "level": "Sedang",
+    "text": "Atasan memberi tugas mendadak dengan tenggat besok, padahal pekerjaan Anda sedang menumpuk. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak karena pekerjaan sudah banyak",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menyusun prioritas, mengomunikasikan dampaknya pada atasan, lalu menyelesaikan tugas sesuai kesepakatan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menerima tugas dan mengerjakannya seadanya",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menerima tugas lalu meminta rekan membantu",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Lembur agar semua pekerjaan selesai tanpa memberi tahu atasan",
+        "score": 4
+      }
+    ],
+    "explanation": "Profesionalisme mencakup manajemen prioritas dan komunikasi. Menyusun prioritas sambil berkomunikasi dengan atasan (5) menjaga kualitas dan transparansi. Lembur tanpa komunikasi (4) baik, tetapi berisiko pada kualitas.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-profesionalisme",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-06",
+    "category": "TKP",
+    "subcategory": "Anti Radikalisme",
+    "level": "Mudah",
+    "text": "Anda menerima pesan berantai di grup kantor yang berisi ajakan membenci kelompok agama tertentu. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meneruskan pesan tersebut ke grup lain",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Mengabaikan pesan tersebut",
+        "score": 3
+      },
+      {
+        "key": "C",
+        "text": "Mengingatkan anggota grup secara santun bahwa pesan itu berpotensi memecah belah, lalu melaporkannya ke pihak berwenang bila perlu",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Keluar dari grup",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Menghapus pesan dari ponsel sendiri",
+        "score": 4
+      }
+    ],
+    "explanation": "Aspek anti radikalisme menilai sikap aktif mencegah penyebaran paham intoleran. Mengingatkan secara santun dan melapor (5) adalah tindakan paling konstruktif.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-anti-radikalisme",
+    "type": "tryout"
+  },
+  {
+    "id": "tkp-07",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "level": "Sedang",
+    "text": "Setelah dilayani, seorang pengguna layanan memberi Anda bingkisan sebagai tanda terima kasih. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerimanya karena layanan sudah selesai",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menolak dengan sopan dan menjelaskan bahwa ASN tidak boleh menerima pemberian terkait layanan",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menerimanya lalu membagikan kepada rekan kantor",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menerimanya lalu melaporkannya sebagai gratifikasi",
+        "score": 4
+      },
+      {
+        "key": "E",
+        "text": "Menolak tanpa memberi penjelasan",
+        "score": 3
+      }
+    ],
+    "explanation": "Integritas ASN menuntut penolakan gratifikasi. Menolak sambil memberi edukasi (5) paling tepat. Menerima lalu melapor (4) masih sesuai aturan, tetapi pencegahan lebih baik.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-profesionalisme",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-08",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "level": "Sedang",
+    "text": "Seorang warga lansia kesulitan mengisi formulir layanan daring di kantor Anda. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendampingi dan membantu mengisi formulir sambil menjelaskan langkahnya",
+        "score": 5
+      },
+      {
+        "key": "B",
+        "text": "Meminta lansia tersebut datang lagi bersama keluarganya",
+        "score": 1
+      },
+      {
+        "key": "C",
+        "text": "Memberikan buku panduan pengisian",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Meminta petugas lain membantu karena Anda sibuk",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Mengisikan formulir tersebut setelah menanyakan datanya",
+        "score": 4
+      }
+    ],
+    "explanation": "Pelayanan prima memperhatikan kelompok rentan. Mendampingi sambil mengedukasi (5) membuat warga terlayani dan lebih mandiri ke depannya.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-pelayanan-publik",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-09",
+    "category": "TKP",
+    "subcategory": "Budaya Organisasi",
+    "level": "Sedang",
+    "text": "Dalam tim proyek, ada satu anggota yang jarang berkontribusi. Sebagai anggota tim, Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkannya langsung ke atasan",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Mengerjakan bagiannya agar proyek tidak terlambat",
+        "score": 3
+      },
+      {
+        "key": "C",
+        "text": "Mengajaknya berdiskusi untuk mengetahui kendalanya dan menyepakati pembagian tugas yang jelas",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya selama proyek berjalan",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Mengingatkannya di forum rapat tim",
+        "score": 4
+      }
+    ],
+    "explanation": "Kerja sama yang efektif dimulai dengan memahami kendala dan memperjelas peran (5). Mengambil alih pekerjaan (3) menyelesaikan masalah sesaat, tetapi tidak menyelesaikan akar persoalan.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-budaya-organisasi",
+    "type": "tryout"
+  },
+  {
+    "id": "tkp-10",
+    "category": "TKP",
+    "subcategory": "Budaya Organisasi",
+    "level": "Mudah",
+    "text": "Rekan kerja Anda yang berbeda agama sedang merayakan hari raya dan mengundang Anda bersilaturahmi. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak datang karena berbeda keyakinan",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Datang bersilaturahmi dengan tetap menghormati keyakinan masing-masing",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Mengirim ucapan melalui pesan saja",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Datang jika rekan lain juga datang",
+        "score": 2
+      },
+      {
+        "key": "E",
+        "text": "Mengirim bingkisan sebagai bentuk penghormatan",
+        "score": 4
+      }
+    ],
+    "explanation": "Menghargai keberagaman diwujudkan lewat interaksi langsung yang tetap menghormati keyakinan masing-masing (5).",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-budaya-organisasi",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-11",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "level": "Sulit",
+    "text": "Atasan meminta Anda menjadi narasumber sosialisasi digitalisasi layanan, padahal Anda belum menguasai materinya. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak karena khawatir salah menyampaikan",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menerima, lalu mempelajari materi secara mendalam dan berdiskusi dengan tim TI sebelum tampil",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Menerima dan menyampaikan seadanya",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Meminta rekan yang lebih paham menggantikan",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Menerima dan meminta tim TI mendampingi saat sosialisasi",
+        "score": 4
+      }
+    ],
+    "explanation": "Pilihan terbaik (5) menunjukkan kemauan belajar dan kolaborasi lintas unit. Meminta pendampingan (4) juga baik, tetapi kurang menunjukkan kesiapan pribadi.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-profesionalisme",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-12",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "level": "Sulit",
+    "text": "Anda menyadari ada kesalahan data dalam laporan yang sudah Anda kirim, dan atasan belum mengetahuinya. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diam saja karena belum ada yang menyadari",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Memperbaiki data diam-diam pada laporan berikutnya",
+        "score": 3
+      },
+      {
+        "key": "C",
+        "text": "Segera melapor kepada atasan, mengakui kesalahan, dan mengirim laporan yang sudah diperbaiki",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Memperbaiki laporan lalu mengirim ulang tanpa penjelasan",
+        "score": 4
+      },
+      {
+        "key": "E",
+        "text": "Menunggu atasan bertanya baru menjelaskan",
+        "score": 2
+      }
+    ],
+    "explanation": "Akuntabilitas berarti berani mengakui dan segera memperbaiki kesalahan secara transparan (5).",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-profesionalisme",
+    "type": "tryout"
+  },
+  {
+    "id": "tkp-13",
+    "category": "TKP",
+    "subcategory": "Anti Radikalisme",
+    "level": "Sedang",
+    "text": "Seorang teman mulai menunjukkan simpati pada kelompok yang menolak Pancasila sebagai dasar negara. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjauhinya",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Mengajaknya berdialog dan memberi pemahaman tentang pentingnya Pancasila sebagai pemersatu",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Melaporkannya ke polisi tanpa berbicara terlebih dahulu",
+        "score": 3
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya karena itu hak pribadi",
+        "score": 1
+      },
+      {
+        "key": "E",
+        "text": "Mengajak tokoh masyarakat untuk membantu menyadarkannya",
+        "score": 4
+      }
+    ],
+    "explanation": "Pendekatan dialogis yang persuasif (5) paling efektif mencegah radikalisme sejak dini. Melibatkan tokoh masyarakat (4) juga baik sebagai langkah lanjutan.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-anti-radikalisme",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-14",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "level": "Sulit",
+    "text": "Menjelang jam layanan tutup, seorang warga datang dengan berkas yang kurang satu dokumen. Warga itu datang dari jauh. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak berkas dan memintanya kembali besok",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Menerima berkas meskipun belum lengkap",
+        "score": 1
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan dokumen yang kurang dan menawarkan solusi sesuai aturan, misalnya pengiriman susulan secara daring bila tersedia",
+        "score": 5
+      },
+      {
+        "key": "D",
+        "text": "Memberikan daftar persyaratan lengkap untuk kunjungan berikutnya",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Memproses bagian yang sudah lengkap dan mencatat kekurangan dokumennya",
+        "score": 4
+      }
+    ],
+    "explanation": "Pelayanan yang baik tetap patuh aturan, tetapi mencari solusi yang memudahkan warga (5). Menerima berkas tidak lengkap (1) melanggar prosedur.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": true,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-pelayanan-publik",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-15",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "level": "Sedang",
+    "text": "Hasil kerja Anda dikritik keras oleh rekan dalam rapat yang dihadiri banyak orang. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membalas kritik tersebut dengan menunjukkan kesalahan rekan",
+        "score": 1
+      },
+      {
+        "key": "B",
+        "text": "Menerima kritik dengan tenang, mencatat masukannya, dan meminta penjelasan lebih lanjut setelah rapat",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Diam saja dan merasa tersinggung",
+        "score": 2
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan alasan pekerjaan Anda saat itu juga",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Berterima kasih atas masukan dan berjanji memperbaikinya",
+        "score": 4
+      }
+    ],
+    "explanation": "Pengendalian diri dan keterbukaan terhadap kritik (5) mencerminkan profesionalisme dan kemauan untuk berkembang.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": false,
+    "active": true,
+    "reviewed": true,
+    "subcategoryId": "tkp-profesionalisme",
+    "type": "tryout"
+  },
+  {
+    "id": "tiu-16",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "level": "Sulit",
+    "text": "Tentukan bilangan berikutnya: 1, 4, 9, 16, 25, …",
+    "options": [
+      {
+        "key": "A",
+        "text": "30"
+      },
+      {
+        "key": "B",
+        "text": "34"
+      },
+      {
+        "key": "C",
+        "text": "36"
+      },
+      {
+        "key": "D",
+        "text": "42"
+      },
+      {
+        "key": "E",
+        "text": "49"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pola bilangan kuadrat: 1², 2², 3², 4², 5², 6² = 36.",
+    "reference": "Kisi-kisi TIU",
+    "premium": false,
+    "active": true,
+    "reviewed": false,
+    "subcategoryId": "tiu-deret-angka",
+    "type": "latihan"
+  },
+  {
+    "id": "tkp-16",
+    "category": "TKP",
+    "subcategory": "Budaya Organisasi",
+    "level": "Mudah",
+    "text": "Anda diminta bekerja sama dengan instansi lain dalam sebuah program. Anda akan …",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti arahan instansi lain sepenuhnya",
+        "score": 2
+      },
+      {
+        "key": "B",
+        "text": "Membangun komunikasi rutin dan menyepakati peran masing-masing",
+        "score": 5
+      },
+      {
+        "key": "C",
+        "text": "Mengerjakan bagian sendiri tanpa koordinasi",
+        "score": 1
+      },
+      {
+        "key": "D",
+        "text": "Berkoordinasi bila ada masalah saja",
+        "score": 3
+      },
+      {
+        "key": "E",
+        "text": "Menunjuk satu penghubung untuk berkomunikasi",
+        "score": 4
+      }
+    ],
+    "explanation": "Koordinasi rutin dan kejelasan peran (5) adalah kunci kolaborasi lintas instansi.",
+    "reference": "Kisi-kisi TKP — KepmenPANRB No. 321 Tahun 2024",
+    "premium": false,
+    "active": true,
+    "reviewed": false,
+    "subcategoryId": "tkp-budaya-organisasi",
+    "type": "latihan"
+  }
+]
