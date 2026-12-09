@@ -17,10 +17,10 @@ function Nav() {
           <Logo light />
         </Link>
         <nav className="hidden items-center gap-7 text-sm font-medium text-navy-100 md:flex">
-          <a href="/#fitur" className="hover:text-white">Fitur</a>
-          <a href="/#cara" className="hover:text-white">Cara kerja</a>
+          <a href={`${import.meta.env.BASE_URL}#fitur`} className="hover:text-white">Fitur</a>
+          <a href={`${import.meta.env.BASE_URL}#cara`} className="hover:text-white">Cara kerja</a>
           <Link to="/harga" className="hover:text-white">Harga</Link>
-          <a href="/#faq" className="hover:text-white">FAQ</a>
+          <a href={`${import.meta.env.BASE_URL}#faq`} className="hover:text-white">FAQ</a>
         </nav>
         <div className="flex items-center gap-2">
           {me ? (

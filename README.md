@@ -12,6 +12,10 @@ npm run dev        # http://localhost:5173
 npm run build      # type-check + bundle produksi
 ```
 
+### Demo publik di GitHub Pages
+
+https://blackpearl23.github.io/gogoglory/ — dibangun dengan `npm run build:pages` (mode `pages`: mock API + panel demo, base `/gogoglory/`) dan di-deploy otomatis oleh `.github/workflows/pages.yml` setiap push ke `main`. Syarat sekali saja: **Settings → Pages → Source: GitHub Actions**.
+
 ### Frontend + backend Laravel
 
 Butuh Docker. PHP/Composer berjalan di container `docker/php` (PHP 8.4).

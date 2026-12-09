@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "dev:api": "vite --mode api",
     "export:seed": "tsx scripts/export-seed.mts",
-    "build:check": "npm run build && node scripts/check-bundle-size.mjs"
+    "build:check": "npm run build && node scripts/check-bundle-size.mjs",
+    "build:pages": "tsc -b && vite build --mode pages && node scripts/pages-fallback.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.84.0",
